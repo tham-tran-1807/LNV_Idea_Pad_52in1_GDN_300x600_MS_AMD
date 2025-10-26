@@ -1,0 +1,2 @@
+# LNV_Idea_Pad_52in1_GDN_300x600_MS_AMD
+LNV_Idea_Pad_52in1_GDN_300x600_MS_AMD
